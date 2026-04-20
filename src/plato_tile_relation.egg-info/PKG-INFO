@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: plato-tile-relation
+Version: 0.1.0
+Summary: Explicit tile relationships — depends, extends, contradicts, supports, graph traversal
+License: MIT
+Requires-Python: >=3.8
